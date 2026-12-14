@@ -1,4 +1,9 @@
 const herfstVazen = [
+{
+  name: "Cozy Autumn",
+  image: "7D3A0489-A75E-4423-A024-0923291F378A.jpeg",
+  price: "€15,00"
+},
   {
   name: "Autumn Friends",
   image: "0181E839-8C65-4E31-9904-3CE0354F313F.png",
