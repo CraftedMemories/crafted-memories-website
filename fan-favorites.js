@@ -16,12 +16,12 @@ const fanFavoritesVazen = [
   },
   {
     name: "Harry Styles",
-    image: "7553D010-FBB5-44AD-87B1-C3F27536C521.png",
+    image: "4C26C4FC-8AE5-46C2-9B08-DF71D7BEDDBC.png",
     price: "€40,00"
   },
   {
     name: "Stitch",
-    image: "DDD24EEC-D693-40B2-B2EA-E6A6AE6B3F89.png",
+    image: "E5167A01-439E-44B3-B6EF-FB97EE41AAE4.png",
     price: "€17,50"
   },
   {
@@ -31,12 +31,12 @@ const fanFavoritesVazen = [
   },
   {
     name: "Mickey Mouse",
-    image: "E5167A01-439E-44B3-B6EF-FB97EE41AAE4.png",
+    image: "DDD24EEC-D693-40B2-B2EA-E6A6AE6B3F89.png",
     price: "€15,00"
   },
   {
     name: "Harry Potter",
-    image: "4C26C4FC-8AE5-46C2-9B08-DF71D7BEDDBC.png",
+    image: "7553D010-FBB5-44AD-87B1-C3F27536C521.png",
     price: "€22,50"
   }
 ];
