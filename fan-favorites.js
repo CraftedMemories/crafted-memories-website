@@ -44,7 +44,19 @@ const fanFavoritesVazen = [
 const fanFavoritesVerkocht = [
   {
   name: "Minnie Mouse",
-  image: "0F63F924-FC5A-4E6B-A31A-DF6C69DEEE0E.png"
+  image: "0F63F924-FC5A-4E6B-A31A-DF6C69DEEE0E.png",
+},
+  {
+  name: "Minnie Mouse LV",
+  image: "65D23F69-B59B-4C34-BB99-0719485CBEE6.png",
+},
+{
+  name: "Alice In Wonderland",
+  image: "CEBC34FC-EA16-49DB-96A3-792650DEFAFC.png",
+},
+{
+  name: "Mario Kart",
+  image: "BC60183B-3ED3-424C-AA96-0AA3F548E031.png",
 },
    {
     name: "Mafia Royale",
