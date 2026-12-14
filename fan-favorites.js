@@ -42,6 +42,10 @@ const fanFavoritesVazen = [
 ];
 
 const fanFavoritesVerkocht = [
+  {
+  name: "Minnie Mouse",
+  image: "0F63F924-FC5A-4E6B-A31A-DF6C69DEEE0E.png"
+},
    {
     name: "Mafia Royale",
     image: "31FB12F1-5037-4913-88D0-F16992F3C587.png",
