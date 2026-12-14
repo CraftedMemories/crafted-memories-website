@@ -15,27 +15,27 @@ const fanFavoritesVazen = [
     price: "€15,00"
   },
   {
-    name: "Love on Tour",
+    name: "Harry Styles",
     image: "7553D010-FBB5-44AD-87B1-C3F27536C521.png",
     price: "€40,00"
   },
   {
-    name: "Tropical Blue",
+    name: "Stitch",
     image: "DDD24EEC-D693-40B2-B2EA-E6A6AE6B3F89.png",
     price: "€17,50"
   },
   {
-    name: "Honey Bee",
+    name: "Winnie The Pooh",
     image: "43E42BC7-C70E-4E8C-BAE5-15466E6D4306.png",
     price: "€15,00"
   },
   {
-    name: "Minty Garden",
+    name: "Mickey Mouse",
     image: "E5167A01-439E-44B3-B6EF-FB97EE41AAE4.png",
     price: "€15,00"
   },
   {
-    name: "Golden Magic",
+    name: "Harry Potter",
     image: "4C26C4FC-8AE5-46C2-9B08-DF71D7BEDDBC.png",
     price: "€22,50"
   }
