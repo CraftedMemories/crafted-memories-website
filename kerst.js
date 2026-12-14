@@ -151,22 +151,22 @@ const kerstVazen = [
   },
   {
     name: "Blue Christmas Magic",
-    image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+    image: "190E5BBB-8C83-48F1-A4B6-0A6C4C90BC0C.png",
     price: "€20,00"
   },
   {
     name: "Pink Christmas Mischief",
-    image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+    image: "75AB2F24-AC2F-487B-9AF8-8122F41C5900.png",
     price: "€25,00"
   },
   {
     name: "Christmas Together",
-    image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+    image: "051BFC9B-4327-4E63-B4E7-DEE64F36F9A6.png",
     price: "€15,00"
   },
   {
     name: "Winter Sisters",
-    image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+    image: "4237E16A-B4A6-4C53-9868-C3E2AEA56CD8.png",
     price: "€25,00"
   }
 ];
