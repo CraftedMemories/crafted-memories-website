@@ -150,7 +150,7 @@ const kerstVazen = [
     price: "€22,50"
   },
   {
-    name: "Stitch Christmas",
+    name: "Stitch Christmas Magic",
     image: "190E5BBB-8C83-48F1-A4B6-0A6C4C90BC0C.png",
     price: "€20,00"
   },
