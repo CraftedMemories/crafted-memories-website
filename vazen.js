@@ -466,7 +466,7 @@ category: "verkocht",
       size: "20 cm hoog × Ø 15 cm"
   },
   {
-    name: "Amy",
+    name: "Amy Winehouse",
     image: "A383C0F9-3424-445E-A973-BFA6EA468EBE.jpeg",
     status: "available",
     price: "€17,50",
@@ -564,7 +564,7 @@ category: "verkocht",
       size: "20 cm hoog × Ø 20 cm"
   },
   {
-    name: "Wild Love",
+    name: "Marylin Monroe",
     image: "6D89D0C3-C4ED-4675-84BA-D15532F8EE0F.jpeg",
     status: "available",
     price: "€15,00",
@@ -646,56 +646,56 @@ category: "verkocht",
     size: "25 cm hoog × Ø 15 cm"
 },
     {
-  name: "Love on Tour",
-  image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+  name: "Harry Styles",
+  image: "7553D010-FBB5-44AD-87B1-C3F27536C521.png",
   price: "€40,00",
     size: "30 cm hoog × Ø 19 cm"
 },
 {
-  name: "Tropical Blue",
-  image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+  name: "Stitch",
+  image: "DDD24EEC-D693-40B2-B2EA-E6A6AE6B3F89.png",
   price: "€17,50",
     size: "21 cm hoog × Ø 14 cm"
 },
 {
-  name: "Honey Bee",
-  image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+  name: "Winnie The Pooh",
+  image: "43E42BC7-C70E-4E8C-BAE5-15466E6D4306.png",
   price: "€15,00",
     size: "16 cm hoog × Ø 17 cm"
 },
 {
-  name: "Minty Garden",
-  image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+  name: "Mickey Mouse",
+  image: "E5167A01-439E-44B3-B6EF-FB97EE41AAE4.png",
   price: "€15,00",
     size: "19 cm hoog × Ø 15 cm"
 },
 {
-  name: "Golden Magic",
-  image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+  name: "Harry Potter",
+  image: "4C26C4FC-8AE5-46C2-9B08-DF71D7BEDDBC.png",
   price: "€22,50",
     size: "25 cm hoog × Ø 13 cm"
 },
 {
-  name: "Blue Christmas Magic",
-  image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+  name: "Stitch Christmas",
+  image: "190E5BBB-8C83-48F1-A4B6-0A6C4C90BC0C.png",
   price: "€20,00",
     size: "23 cm hoog × Ø 17 cm"
 },
 {
-  name: "Pink Christmas Mischief",
-  image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+  name: "The Grinch",
+  image: "75AB2F24-AC2F-487B-9AF8-8122F41C5900.png",
   price: "€25,00",
     size: "26 cm hoog × Ø 22 cm"
 },
 {
-  name: "Christmas Together",
-  image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+  name: "Christmas Mickey",
+  image: "051BFC9B-4327-4E63-B4E7-DEE64F36F9A6.png",
   price: "€15,00",
     size: "15 cm hoog × Ø 15 cm"
 },
 {
-  name: "Winter Sisters",
-  image: "85C51A86-FC00-4763-B7ED-3511754EF2CD.png",
+  name: "Frozen",
+  image: "4237E16A-B4A6-4C53-9868-C3E2AEA56CD8.png",
   price: "€25,00",
     size: "26 cm hoog × Ø 19 cm"
 },
@@ -749,7 +749,7 @@ category: "verkocht",
     category: "verkocht",
 },
 {
-  name: "Happy Friends",
+  name: "Woezel & Pip",
   image: "0D17E4DB-FA7A-4909-A952-78E06C297F8D.jpeg",
   status: "sold-out",
     category: "verkocht",
@@ -947,7 +947,7 @@ category: "verkocht",
     category: "verkocht",
 },
 {
-  name: "Beatles Abbey Road",
+  name: "The Beatles",
   image: "DFE7C088-A237-4C98-99BC-C540738210A0.jpeg",
   status: "sold-out",
     category: "verkocht",
