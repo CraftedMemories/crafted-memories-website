@@ -564,7 +564,7 @@ category: "verkocht",
       size: "20 cm hoog × Ø 20 cm"
   },
   {
-    name: "Marylin Monroe",
+    name: "Marilyn Monroe",
     image: "6D89D0C3-C4ED-4675-84BA-D15532F8EE0F.jpeg",
     status: "available",
     price: "€15,00",
@@ -971,7 +971,7 @@ category: "verkocht",
     category: "verkocht",
 },
 {
-  name: "Elvis presley",
+  name: "Elvis Presley",
   image: "0C311DF8-5453-46C5-9B6B-8F7A255EAC0F.jpeg",
   status: "sold-out",
     category: "verkocht",
