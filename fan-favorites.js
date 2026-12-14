@@ -1,6 +1,6 @@
 const fanFavoritesVazen = [
   {
-    name: "Amy",
+    name: "Amy Winehouse",
     image: "A383C0F9-3424-445E-A973-BFA6EA468EBE.jpeg",
     price: "€17,50"
   },
