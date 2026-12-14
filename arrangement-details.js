@@ -1,4 +1,40 @@
 const arrangementDetails = {
+  
+  "Christmas Wonderland": [
+    "IMG_4691.jpeg",
+    "IMG_4692.jpeg",
+    "IMG_4693.jpeg",
+    "IMG_4694.jpeg"
+  ],
+
+  "Pink Christmas Cottage": [
+    "IMG_4699.jpeg",
+    "IMG_4700.jpeg",
+    "IMG_4701.jpeg",
+    "IMG_4702.jpeg"
+  ],
+
+  "Magical Christmas": [
+    "IMG_4695.jpeg",
+    "IMG_4696.jpeg",
+    "IMG_4697.jpeg",
+    "IMG_4698.jpeg"
+  ],
+
+  "Golden Christmas": [
+    "IMG_4683.jpeg",
+    "IMG_4684.jpeg",
+    "IMG_4685.jpeg",
+    "IMG_4686.jpeg"
+  ],
+
+  "Cozy Autumn": [
+    "IMG_4704.jpeg",
+    "IMG_4705.jpeg",
+    "IMG_4706.jpeg",
+    "IMG_4707.jpeg"
+  ],
+    
       "Autumn Friends": [
   "IMG_2850.jpeg",
   "IMG_2851.jpeg",
