@@ -269,7 +269,7 @@ const arrangementDetails = {
     "IMG_6255.jpeg"
   ],
 
-  "Amy": [
+  "Amy Winehouse": [
     "IMG_6245.jpeg",
     "IMG_6246.jpeg",
     "IMG_6247.jpeg",
@@ -344,7 +344,7 @@ const arrangementDetails = {
     "IMG_6082.jpeg"
   ],
 
-  "Wild Love": [
+  "Marilyn Monroe": [
     "IMG_6074.jpeg",
     "IMG_6075.jpeg",
     "IMG_6076.jpeg",
@@ -539,63 +539,63 @@ const arrangementDetails = {
   "IMG_0224.jpeg",
   "IMG_0225.jpeg"
 ],
-  "Tropical Blue": [
+  "Stitch": [
   "IMG_6135.jpeg",
   "IMG_6136.jpeg",
   "IMG_6137.jpeg",
   "IMG_6138.jpeg"
 ],
 
-"Honey Bee": [
+"Winnie The Pooh": [
   "IMG_6151.jpeg",
   "IMG_6152.jpeg",
   "IMG_6153.jpeg",
   "IMG_6154.jpeg"
 ],
 
-"Minty Garden": [
+"Micky Mouse": [
   "IMG_6294.jpeg",
   "IMG_6295.jpeg",
   "IMG_6296.jpeg",
   "IMG_6297.jpeg"
 ],
 
-"Golden Magic": [
+"Harry Potter": [
   "IMG_6127.jpeg",
   "IMG_6128.jpeg",
   "IMG_6129.jpeg",
   "IMG_6130.jpeg"
 ],
 
-"Blue Christmas Magic": [
+"Stitch Christmas Magic": [
   "IMG_0217.jpeg",
   "IMG_0218.jpeg",
   "IMG_0219.jpeg",
   "IMG_0220.jpeg"
 ],
 
-"Pink Christmas Mischief": [
+"The Grinch": [
   "IMG_0227.jpeg",
   "IMG_0228.jpeg",
   "IMG_0229.jpeg",
   "IMG_0230.jpeg"
 ],
 
-"Christmas Together": [
+"Christmas Mickey": [
   "IMG_0187.jpeg",
   "IMG_0188.jpeg",
   "IMG_0189.jpeg",
   "IMG_0190.jpeg"
 ],
 
-"Winter Sisters": [
+"Frozen": [
   "IMG_0177.jpeg",
   "IMG_0178.jpeg",
   "IMG_0179.jpeg",
   "IMG_0180.jpeg"
 ],
 
-"Love on Tour": [
+"Harry Styles": [
   "IMG_7647.jpeg",
   "IMG_7649.jpeg",
   "IMG_7650.jpeg",
