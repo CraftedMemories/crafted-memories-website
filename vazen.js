@@ -676,7 +676,7 @@ category: "verkocht",
     size: "25 cm hoog × Ø 13 cm"
 },
 {
-  name: "Stitch Christmas",
+  name: "Stitch Christmas Magic",
   image: "190E5BBB-8C83-48F1-A4B6-0A6C4C90BC0C.png",
   price: "€20,00",
     size: "23 cm hoog × Ø 17 cm"
