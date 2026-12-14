@@ -659,13 +659,13 @@ category: "verkocht",
 },
     {
   name: "Harry Styles",
-  image: "7553D010-FBB5-44AD-87B1-C3F27536C521.png",
+  image: "4C26C4FC-8AE5-46C2-9B08-DF71D7BEDDBC.png",
   price: "€40,00",
     size: "30 cm hoog × Ø 19 cm"
 },
 {
   name: "Stitch",
-  image: "DDD24EEC-D693-40B2-B2EA-E6A6AE6B3F89.png",
+  image: "E5167A01-439E-44B3-B6EF-FB97EE41AAE4.png",
   price: "€17,50",
     size: "21 cm hoog × Ø 14 cm"
 },
@@ -677,37 +677,37 @@ category: "verkocht",
 },
 {
   name: "Mickey Mouse",
-  image: "E5167A01-439E-44B3-B6EF-FB97EE41AAE4.png",
+  image: "DDD24EEC-D693-40B2-B2EA-E6A6AE6B3F89.png",
   price: "€15,00",
     size: "19 cm hoog × Ø 15 cm"
 },
 {
   name: "Harry Potter",
-  image: "4C26C4FC-8AE5-46C2-9B08-DF71D7BEDDBC.png",
+  image: "7553D010-FBB5-44AD-87B1-C3F27536C521.png",
   price: "€22,50",
     size: "25 cm hoog × Ø 13 cm"
 },
 {
   name: "Stitch Christmas Magic",
-  image: "190E5BBB-8C83-48F1-A4B6-0A6C4C90BC0C.png",
+  image: "4237E16A-B4A6-4C53-9868-C3E2AEA56CD8.png",
   price: "€20,00",
     size: "23 cm hoog × Ø 17 cm"
 },
 {
   name: "The Grinch",
-  image: "75AB2F24-AC2F-487B-9AF8-8122F41C5900.png",
+  image: "051BFC9B-4327-4E63-B4E7-DEE64F36F9A6.png",
   price: "€25,00",
     size: "26 cm hoog × Ø 22 cm"
 },
 {
   name: "Christmas Mickey",
-  image: "051BFC9B-4327-4E63-B4E7-DEE64F36F9A6.png",
+  image: "75AB2F24-AC2F-487B-9AF8-8122F41C5900.png",
   price: "€15,00",
     size: "15 cm hoog × Ø 15 cm"
 },
 {
   name: "Frozen",
-  image: "4237E16A-B4A6-4C53-9868-C3E2AEA56CD8.png",
+  image: "190E5BBB-8C83-48F1-A4B6-0A6C4C90BC0C.png",
   price: "€25,00",
     size: "26 cm hoog × Ø 19 cm"
 },
