@@ -43,6 +43,15 @@ const arrangements = [
   size: "15 cm hoog × Ø 15 cm",
   category: "herfst"
 },
+  
+{
+  name: "Cozy Autumn",
+  image: "7D3A0489-A75E-4423-A024-0923291F378A.jpeg",
+  status: "available",
+  price: "€15,00",
+  size: "19 cm hoog × Ø 13 cm",
+  category: "herfst"
+},
   {
   name: "Queen’s Garden Duo",
   image: "2437B71D-784A-40BE-9A43-BD22A47B7E37.jpeg",
@@ -711,7 +720,38 @@ category: "verkocht",
   price: "€25,00",
     size: "26 cm hoog × Ø 19 cm"
 },
-
+{
+  name: "Christmas Wonderland",
+  image: "F38C4BC0-6C06-49CD-8167-AF78C5094B60.png",
+  status: "available",
+  price: "€20,00",
+  size: "20 cm hoog × Ø 20 cm",
+  category: "kerst"
+},
+{
+  name: "Pink Christmas Cottage",
+  image: "084687FF-A2CE-4537-A274-99506EF35930.png",
+  status: "available",
+  price: "€20,00",
+  size: "25 cm hoog × Ø 15 cm",
+  category: "kerst"
+},
+{
+  name: "Magical Christmas",
+  image: "0C50E6BF-4063-434F-A4E0-47809C39DF91.png",
+  status: "available",
+  price: "€20,00",
+  size: "22 cm hoog × Ø 17 cm",
+  category: "kerst"
+},
+{
+  name: "Golden Christmas",
+  image: "2F9BB3BA-8F68-46C5-84A9-C2AF17A5B907.png",
+  status: "available",
+  price: "€22,50",
+  size: "31 cm hoog × Ø 19 cm",
+  category: "kerst"
+},
   {
   name: "Bohemian Bloom",
   image: "83E65058-13F1-4FFC-A1A5-9F2539CB7F43.jpeg",
