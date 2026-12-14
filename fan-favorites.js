@@ -10,7 +10,7 @@ const fanFavoritesVazen = [
     price: "€17,50"
   },
   {
-    name: "Wild Love",
+    name: "Marilyn Monroe",
     image: "6D89D0C3-C4ED-4675-84BA-D15532F8EE0F.jpeg",
     price: "€15,00"
   },
@@ -55,7 +55,7 @@ const fanFavoritesVerkocht = [
     image: "A2A41468-14C0-4466-A314-8E4B9229496D.jpeg"
   },
   {
-    name: "Happy Friends",
+    name: "Woezel & Pip",
     image: "0D17E4DB-FA7A-4909-A952-78E06C297F8D.jpeg"
   },
   {
@@ -79,7 +79,7 @@ const fanFavoritesVerkocht = [
     image: "88E6D3C8-DB87-453A-90C9-50120182B34C.jpeg"
   },
   {
-    name: "Beatles Abbey Road",
+    name: "The Beatles",
     image: "DFE7C088-A237-4C98-99BC-C540738210A0.jpeg"
   },
   {
@@ -87,7 +87,7 @@ const fanFavoritesVerkocht = [
     image: "D450169A-BEB9-4834-A5CA-FE6380DABC86.jpeg"
   },
   {
-    name: "Elvis presley",
+    name: "Elvis Presley",
     image: "0C311DF8-5453-46C5-9B6B-8F7A255EAC0F.jpeg"
   },
   {
