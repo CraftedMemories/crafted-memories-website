@@ -1,4 +1,29 @@
 const kerstVazen = [
+  
+{
+  name: "Christmas Wonderland",
+  price: "€20,00",
+  size: "20 cm hoog × Ø 20 cm",
+  image: "F38C4BC0-6C06-49CD-8167-AF78C5094B60.png"
+},
+{
+  name: "Pink Christmas Cottage",
+  price: "€20,00",
+  size: "25 cm hoog × Ø 15 cm",
+  image: "084687FF-A2CE-4537-A274-99506EF35930.png"
+},
+{
+  name: "Magical Christmas",
+  price: "€20,00",
+  size: "22 cm hoog × Ø 17 cm",
+  image: "0C50E6BF-4063-434F-A4E0-47809C39DF91.png"
+},
+{
+  name: "Golden Christmas",
+  price: "€22,50",
+  size: "31 cm hoog × Ø 19 cm",
+  image: "2F9BB3BA-8F68-46C5-84A9-C2AF17A5B907.png"
+},
 {
   name: "Merry Gnome",
   price: "€12,50",
