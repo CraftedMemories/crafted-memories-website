@@ -1,5 +1,17 @@
 const arrangements = [
   {
+  name: "Stitch Christmas",
+  image: "9EEA19CF-6DDC-409A-B049-3DBBF555687D.jpeg",
+  status: "sold-out",
+  category: "verkocht"
+},
+{
+  name: "Cocoa & Cheer",
+  image: "15BE0F96-CD44-47B3-996C-73750F556B8E.png",
+  status: "sold-out",
+  category: "verkocht"
+},
+  {
   name: "Autumn Friends",
   image: "0181E839-8C65-4E31-9904-3CE0354F313F.png",
   status: "available",
