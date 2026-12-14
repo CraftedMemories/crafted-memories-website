@@ -553,7 +553,7 @@ const arrangementDetails = {
   "IMG_6154.jpeg"
 ],
 
-"Micky Mouse": [
+"Mickey Mouse": [
   "IMG_6294.jpeg",
   "IMG_6295.jpeg",
   "IMG_6296.jpeg",
